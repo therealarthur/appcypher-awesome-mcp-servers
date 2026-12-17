@@ -330,6 +330,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://cdn.simpleicons.org/unity/899499" height="14"/> [Unity Engine](https://github.com/IvanMurzak/Unity-MCP)<sup><sup>1</sup></sup> - Tools for Unity Editor and for a game made with Unity
 - <img src="https://cdn.simpleicons.org/unity/899499" height="14"/> [UnityEngine](https://github.com/CoderGamester/mcp-unity)<sup><sup>2</sup></sup> - Unity3d Game Engine integration for game development
 - <img src="https://cdn.simpleicons.org/unity/899499" height="14"/> [Unity Engine](https://github.com/codemaestroai/advanced-unity-mcp)<sup><sup>3</sup></sup> - Advanced Unity MCP from Code Maestro. Build, debug, profile, and manage assets, scenes, and scripts with natural language via MCP.
+- <img src="https://myrlin.io/home-studio/hat-mark.svg" height="14"/> [Myrlin Studio](https://github.com/MyrlinLabs/myrlin-studio-mcp) - Official hosted remote MCP server (`https://api.myrlin.io/mcp`, `io.myrlin/studio`) for LLM-driven AI 3D models: editable BlockyModels (`.bbmodel`, `.blockymodel`, `.mcaddon`), separated 3D meshes (`GLB`, `FBX`, `OBJ`, `USDZ`), watertight 3D printable `STL`/`3MF`, skins, and animations via Streamable HTTP and OAuth 2.1.
 
 <br />
 
